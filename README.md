@@ -2,7 +2,7 @@
 
 10-node ESP32-C5 scanner carrier board. One master, a bank of scan nodes, single USB-C power in.
 
-Status: **PacketHog-V2 restock is in hand and for sale, limited stock.** The first batch sold out in about 3 days. V1 (first batch of 8) is sold out. Every V2 board is assembled and checked before it ships.
+Status: **PacketHog-V2 restock is in hand and for sale, limited stock.** The first batch sold out in about 3 days. V1 (first batch of 8) is sold out. Every V2 board is assembled and checked before it ships. I'll keep restocking V2 in small batches as demand allows while V3 is in design.
 
 ## What it is
 
@@ -21,6 +21,20 @@ PacketHog-V2: **$100**, shipping to the US only right now. Same price for every 
 Options at checkout: Connector - RP-SMA soldered (default), SMA soldered (limited; SMA and RP-SMA have the same threads but opposite center contacts and do not mate, so match your antennas or pigtails), or Bare Board (as received from assembly, SMA positions empty). Case - Normal Case (default) or Fan Case (limited). Cases are black with no logo, and every board comes with one. The fan case files are also in this repo if you want to print your own. Name and Discord are optional at checkout; I only need a shipping address and email.
 
 Modules (Seeed XIAO ESP32-C5), antennas and fan not included. Outside the US, message me on Discord first - import VAT, duties and carrier fees are paid by the buyer on delivery.
+
+## Sales so far
+
+As of Nov 29, 2026:
+
+| Run | Boards | Result |
+|-----|--------|--------|
+| V1, first batch | 8 | Sold out |
+| V2, first batch | 15 | Sold out in about 3 days |
+| V2, restock | 15 | Built and in hand, on sale now |
+
+- 23 boards sold across V1 and V2 so far, before the restock.
+- The V2 restock alert list had 17 unique signups in its first days, roughly matching the size of the restock batch.
+- Batches stay small on purpose. I order the next one when enough people are left unfilled, so stock depends on demand and I don't promise a date. If the order link shows unavailable, the restock list is at [tally.so/r/Z9Elga](https://tally.so/r/Z9Elga).
 
 ## Case hardware
 
