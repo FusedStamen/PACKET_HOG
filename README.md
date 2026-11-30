@@ -18,7 +18,7 @@ PacketHog-V2: **$100**, shipping to the US only right now. Same price for every 
 
 [fusedstamen.com/packethogv2](https://fusedstamen.com/packethogv2)
 
-Options at checkout: soldered RP-SMA connectors (default), soldered standard SMA (limited; SMA and RP-SMA have the same threads but opposite center contacts and do not mate, so match your antennas or pigtails), or bare board (as received from assembly, SMA positions empty). Every board comes with the standard printed case. A case with a 30mm fan opening is available to print from this repo if you want one. Name and Discord are optional at checkout; I only need a shipping address and email.
+Options at checkout: Connector - RP-SMA soldered (default), SMA soldered (limited; SMA and RP-SMA have the same threads but opposite center contacts and do not mate, so match your antennas or pigtails), or Bare Board (as received from assembly, SMA positions empty). Case - Normal Case (default) or Fan Case (limited). Cases are black with no logo, and every board comes with one. The fan case files are also in this repo if you want to print your own. Name and Discord are optional at checkout; I only need a shipping address and email.
 
 Modules (Seeed XIAO ESP32-C5), antennas and fan not included. Outside the US, message me on Discord first - import VAT, duties and carrier fees are paid by the buyer on delivery.
 
