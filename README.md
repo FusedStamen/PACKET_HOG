@@ -14,22 +14,22 @@ Board size: 183.7mm x 121.1mm (7.23 x 4.77 in), 1.6mm thick. Standard case: 188.
 
 ## Buy it
 
-PacketHog-V2: **$100**, shipping to the US only right now. Same price for every option. 
-
-Order here: [buy.stripe.com/4gM8wId5hdFD11Qf6L4Ja07](https://buy.stripe.com/4gM8wId5hdFD11Qf6L4Ja07). 
-
-Boards are assembled and cased to order, so expect about a week to ship. Stock is limited; if the link shows unavailable, join the restock list: [tally.so/r/Z9Elga](https://tally.so/r/Z9Elga). 
-
-**International orders:** message me on Discord first for a shipping quote (buyer pays import VAT and duties).
+PacketHog-V2: **$100**, shipping to the US only right now. Same price for every option. Order here: [buy.stripe.com/4gM8wId5hdFD11Qf6L4Ja07](https://buy.stripe.com/4gM8wId5hdFD11Qf6L4Ja07). Boards are assembled and cased to order, so expect about a week to ship. Stock is limited; if the link shows unavailable, join the restock list: [tally.so/r/Z9Elga](https://tally.so/r/Z9Elga). International orders: message me on Discord first for a shipping quote (buyer pays import VAT and duties).
 
 [fusedstamen.com/packethogv2](https://fusedstamen.com/packethogv2)
 
-Options at checkout: 
-Connector - RP-SMA soldered (default), SMA soldered (limited; SMA and RP-SMA have the same threads but opposite center contacts and do not mate, so match your antennas or pigtails), or Bare Board (as received from assembly, SMA positions empty). 
-
-Case - Normal Case (default) or Fan Case (limited). Cases are black with no logo, and every board comes with one. The fan case files are also in this repo if you want to print your own. Name and Discord are optional at checkout; I only need a shipping address and email.
+Options at checkout: Connector - RP-SMA soldered (default), SMA soldered (limited; SMA and RP-SMA have the same threads but opposite center contacts and do not mate, so match your antennas or pigtails), or Bare Board (as received from assembly, SMA positions empty). Case - Normal Case (default) or Fan Case (limited). Cases are black with no logo, and every board comes with one. The fan case files are also in this repo if you want to print your own. Name and Discord are optional at checkout; I only need a shipping address and email.
 
 Modules (Seeed XIAO ESP32-C5), antennas and fan not included. Outside the US, message me on Discord first - import VAT, duties and carrier fees are paid by the buyer on delivery.
+
+## Extra cases
+
+Printed cases are sold separately for **$20 each, US shipping included**, printed to order (about a week): [buy.stripe.com/eVq6oA6GT1WVh0Oe2H4Ja08](https://buy.stripe.com/eVq6oA6GT1WVh0Oe2H4Ja08). Same price for every option.
+
+- **Case:** Normal Case, Fan Case (fits a 30mm fan), or Logo Case (green logo on the lid).
+- **Color:** Black or White. For the Logo Case, Black means a black base with a green logo, and White means a white base with a green logo.
+- Outside the US, message me on Discord first for a shipping quote.
+- The case files are free in this repo if you'd rather print your own.
 
 ## Sales so far
 
