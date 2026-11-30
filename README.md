@@ -2,7 +2,7 @@
 
 10-node ESP32-C5 scanner carrier board. One master, a bank of scan nodes, single USB-C power in.
 
-Status: **PacketHog-V2 first batch is sold out. A restock order has been placed** (no firm arrival date, no preorders; the store page reopens when boards are in hand). V1 (first batch of 8) is also sold out. Every V2 board is assembled and checked before it ships.
+Status: **PacketHog-V2 restock is in hand and for sale, limited stock.** The first batch sold out in about 3 days. V1 (first batch of 8) is sold out. Every V2 board is assembled and checked before it ships.
 
 ## What it is
 
@@ -14,11 +14,11 @@ Board size: 183.7mm x 121.1mm (7.23 x 4.77 in), 1.6mm thick. Standard case: 188.
 
 ## Buy it
 
-PacketHog-V2: **$100**, shipping to the US only right now. Same price for every option. **Currently sold out, restock ordered.** Restock alert signup: [tally.so/r/Z9Elga](https://tally.so/r/Z9Elga)
+PacketHog-V2: **$100**, shipping to the US only right now. Same price for every option. Order here: [buy.stripe.com/4gM8wId5hdFD11Qf6L4Ja07](https://buy.stripe.com/4gM8wId5hdFD11Qf6L4Ja07). Boards are assembled and cased to order, so expect about a week to ship. Stock is limited; if the link shows unavailable, join the restock list: [tally.so/r/Z9Elga](https://tally.so/r/Z9Elga). International orders: message me on Discord first for a shipping quote (buyer pays import VAT and duties).
 
 [fusedstamen.com/packethogv2](https://fusedstamen.com/packethogv2)
 
-Options at checkout when available: soldered RP-SMA connectors, or bare board (as received from assembly, SMA positions empty). Every board comes with the standard printed case. A case with a 30mm fan opening is available to print from this repo if you want one. Name and Discord are optional at checkout; I only need a shipping address and email.
+Options at checkout: soldered RP-SMA connectors (default), soldered standard SMA (limited; SMA and RP-SMA have the same threads but opposite center contacts and do not mate, so match your antennas or pigtails), or bare board (as received from assembly, SMA positions empty). Every board comes with the standard printed case. A case with a 30mm fan opening is available to print from this repo if you want one. Name and Discord are optional at checkout; I only need a shipping address and email.
 
 Modules (Seeed XIAO ESP32-C5), antennas and fan not included. Outside the US, message me on Discord first - import VAT, duties and carrier fees are paid by the buyer on delivery.
 
