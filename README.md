@@ -2,7 +2,7 @@
 
 10-node ESP32-C5 scanner carrier board. One master, a bank of scan nodes, single USB-C power in.
 
-Status: **PacketHog-V2 restock is in hand and for sale, limited stock.** The first batch sold out in about 3 days. V1 (first batch of 8) is sold out. Every V2 board is assembled and checked before it ships. I'll keep restocking V2 in small batches as demand allows while V3 is in design.
+Status: **PacketHog-V2 restock is in hand and for sale, limited stock.** The first batch sold out in about 3 days. V1 (first batch of 8) is sold out. Every V2 board is assembled and checked before it ships. V3 is on indefinite hold (not started, no date) due to limited time and lower-than-expected demand.
 
 ## What it is
 
@@ -61,9 +61,7 @@ As of Nov 29, 2026:
 - **Prototype 2** - CH224K removed entirely; replaced with 5.1kΩ pull-down resistors on CC1/CC2, forcing 5V-default behavior regardless of charger. Also added reverse-polarity protection, a fuse at the power input, bulk + per-node decoupling capacitors, and 10 edge-mounted SMA connectors for external antennas. Had a layout flaw: SMA connector mounts sat too close to the header pins, leaving insufficient clearance to hand-solder/route pigtail connections without crowding the header footprints. Also shipped without mounting holes, so boards couldn't be securely fastened into a case.
 - **PacketHog-V1** - Fixes the clearance flaw by widening the board (77.1mm to 121.1mm) to give proper spacing between the SMA connectors and the header rows. Added M3 mounting holes. Rounded board corners. SMA connectors hand-soldered (not PCBA-populated). First batch of 8 sold out.
 - **PacketHog-V2** - Current revision. Power traces widened from 0.5mm to 1.0mm (the USB-C-to-fuse run is limited by the connector pad width). Added a 2-pin fan header (5V + GND, factory assembled). Added an AUX 5V/GND through-hole header, unpopulated, same pinout as the fan header (square pad GND, round pad +5V). Added 7 labelled test points: USB input voltage, between fuse and diode, 5V rail, far-end 5V, and 3x GND. Silkscreen cleanup; back label says V2. Power parts unchanged from V1. Still hand-soldered through-hole RP-SMA (mechanical only), plain USB-C 5V with no PD, 3A maximum (PTC fuse, fan counts against it).
-- **Planned for V3** - Power switch, power LED, onboard U.FL plus edge SMA, battery input, possibly 4-layer.
-
-**Known issue:** some nodes drop out with certain off-brand USB cables or power banks. Cause not yet measured; V2 does not claim to fix it. Use a decent USB-C cable and a supply that can deliver 5V at 3A.
+- **V3** - On indefinite hold. One idea I may revisit someday: onboard U.FL plus edge SMA.
 
 ## Status of what's tested
 
@@ -73,6 +71,7 @@ As of Nov 29, 2026:
 | Fully populated board scanning | Tested |
 | PacketHog-V1 board fab/assembly | Tested |
 | PacketHog-V2 board fab/assembly | Tested (each board checked before shipping) |
+| PacketHog-V2 power (AC adapter, battery power bank, car) | Tested, 1 hour runs with no drop-offs noticed; current checked with a USB meter |
 | Fan case (30mm) | Complete, files in this repo |
 | Antenna path (module -> U.FL/SMA pigtail) | Tested |
 
