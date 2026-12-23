@@ -4,6 +4,8 @@
 
 Status: **PacketHog-V2 restock is in hand and for sale, limited stock.** The first batch sold out in about 3 days. V1 (first batch of 8) is sold out. Every V2 board is assembled and checked before it ships. V3 is on indefinite hold (not started, no date) due to limited time and lower-than-expected demand.
 
+**Building your own:** files are shared as-is for personal builds. I don't offer help with ordering, parts or assembly, and you build at your own risk. If you want one, I sell them: [fusedstamen.com/packethogv2](https://fusedstamen.com/packethogv2)
+
 ## What it is
 
 Packet Hog C5 is a carrier board built around the Seeed XIAO ESP32-C5. One master node coordinates a bank of scanner nodes over ESP-NOW, each scanning dual-band Wi-Fi (2.4/5 GHz) and BLE. The whole array runs off a single USB-C input.
