@@ -2,7 +2,7 @@
 
 10-node ESP32-C5 scanner carrier board. One master, a bank of scan nodes, single USB-C power in.
 
-Status: **PacketHog-V2 restock is in hand and for sale, limited stock.** The first batch sold out in about 3 days. V1 (first batch of 8) is sold out. Every V2 board is assembled and checked before it ships. V3 is on indefinite hold (not started, no date) due to limited time and lower-than-expected demand.
+Status: **PacketHog-V2 restock is in hand and for sale, limited stock.** The first batch sold out in about 3 days. V1 (first batch of 8) is sold out. Every V2 board is assembled and checked before it ships. V3 has no date and depends on V2 sales.
 
 **Building your own:** files are shared as-is for personal builds. I don't offer help with ordering, parts or assembly, and you build at your own risk. If you want one, I sell them: [fusedstamen.com/packethogv2](https://fusedstamen.com/packethogv2)
 
@@ -63,7 +63,7 @@ As of Nov 29, 2026:
 - **Prototype 2** - CH224K removed entirely; replaced with 5.1kΩ pull-down resistors on CC1/CC2, forcing 5V-default behavior regardless of charger. Also added reverse-polarity protection, a fuse at the power input, bulk + per-node decoupling capacitors, and 10 edge-mounted SMA connectors for external antennas. Had a layout flaw: SMA connector mounts sat too close to the header pins, leaving insufficient clearance to hand-solder/route pigtail connections without crowding the header footprints. Also shipped without mounting holes, so boards couldn't be securely fastened into a case.
 - **PacketHog-V1** - Fixes the clearance flaw by widening the board (77.1mm to 121.1mm) to give proper spacing between the SMA connectors and the header rows. Added M3 mounting holes. Rounded board corners. SMA connectors hand-soldered (not PCBA-populated). First batch of 8 sold out.
 - **PacketHog-V2** - Current revision. Power traces widened from 0.5mm to 1.0mm (the USB-C-to-fuse run is limited by the connector pad width). Added a 2-pin fan header (5V + GND, factory assembled). Added an AUX 5V/GND through-hole header, unpopulated, same pinout as the fan header (square pad GND, round pad +5V). Added 7 labelled test points: USB input voltage, between fuse and diode, 5V rail, far-end 5V, and 3x GND. Silkscreen cleanup; back label says V2. Power parts unchanged from V1. Still hand-soldered through-hole RP-SMA (mechanical only), plain USB-C 5V with no PD, 3A maximum (PTC fuse, fan counts against it).
-- **V3** - On indefinite hold. One idea I may revisit someday: onboard U.FL plus edge SMA.
+- **V3** - No date; depends on V2 sales. I'm working on a smaller side project that may help try out some ideas, but larger changes need a full 10-node board to validate. Proposed: onboard U.FL plus edge SMA, and a power fix for extreme edge cases.
 
 ## Status of what's tested
 
@@ -76,6 +76,19 @@ As of Nov 29, 2026:
 | PacketHog-V2 power (AC adapter, battery power bank, car) | Tested, 1 hour runs with no drop-offs noticed; current checked with a USB meter |
 | Fan case (30mm) | Complete, files in this repo |
 | Antenna path (module -> U.FL/SMA pigtail) | Tested |
+| PacketHog-V2 under a heavy radio stress load | Some nodes reset, see Power testing |
+
+## Power testing
+
+**Normal scanning:** on a V2 board with stock Biscuit firmware 1.3.5 and 10 nodes, the 5V test points held at 4.58-4.61V.
+
+**Stress test:** in a separate test, custom firmware loaded the radios far harder than normal wardriving. With 10 nodes, some reset. This happened on two different USB power sources with the same cable. Runs with 7 and 8 nodes at the highest setting had no resets (about 5 and 11 minutes). Under that load, diode D1 dropped 0.35V and fuse F1 dropped 0.03V.
+
+The likely cause is brief voltage dips, but that is not confirmed. Seeing them requires an oscilloscope, because a multimeter or USB meter is too slow.
+
+**Proposed V3 power fix (untested), for extreme edge cases like this:** replace D1 with a low-drop ideal diode circuit, then add capacitance near the nodes only if resets remain, since extra capacitance raises the current surge at plug-in.
+
+Test data: [Packet_Hog-v2-Power_Testing.xlsx](./hardware/Packet_Hog-v2-Power_Testing.xlsx)
 
 ## Thermal notes
 
@@ -83,7 +96,7 @@ I ran a thermal test on a V1 board in a closed case in a room at about 78F (25.5
 
 For reference, Espressif rates the ESP32-C5 modules for an operating ambient temperature of -40C to 85C (185F). The Seeed XIAO ESP32-C5 board is listed at 0C to 85C. Nodes ran well inside that range in my test, so I don't think a fan is necessary. The fan header and fan case are there if you want extra airflow or plan to run in a hot environment, such as a car parked in the sun. Those limits are ambient ratings, so a very hot environment leaves less margin.
 
-Test data: [Packet_Hog-v1-Thermal_Testing.xlsx](./Packet_Hog-v1-Thermal_Testing.xlsx)
+Test data: [Packet_Hog-v1-Thermal_Testing.xlsx](./hardware/Packet_Hog-v1-Thermal_Testing.xlsx)
 
 ## License
 
